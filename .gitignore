@@ -1,0 +1,25 @@
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+.tiktok-session.json
+/.aws/
+
+# Ambientes virtuais e cache do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Testes, cobertura e ferramentas de análise
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Artefatos de empacotamento
+build/
+dist/
+*.egg-info/

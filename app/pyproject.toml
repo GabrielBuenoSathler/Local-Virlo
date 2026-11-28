@@ -1,0 +1,32 @@
+[project]
+name = "local-virlo"
+version = "0.1.0"
+description = "API e coletor de métricas de vídeos públicos do TikTok"
+authors = []
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "playwright==1.65.2",
+    "python-dotenv==1.2.4",
+    "fastapi>=0.115,<1.0",
+    "uvicorn[standard]>=0.34,<1.0",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.local]
+optional = true
+
+[tool.poetry.group.local.dependencies]
+opencv-python-headless = "5.1.0.95"
+numpy = "2.5.5"
+
+[tool.poetry.group.captcha]
+optional = true
+
+[tool.poetry.group.captcha.dependencies]
+tiktok-captcha-solver = "0.9.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
